@@ -1,0 +1,89 @@
+/* ===== What I Do Section ===== */
+.whatido-section {
+  background: var(--bg-alt);
+}
+
+.whatido-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.whatido-card {
+  padding: 40px 28px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+  position: relative;
+}
+
+.whatido-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-4px);
+}
+
+.whatido-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.whatido-card:hover::before {
+  opacity: 1;
+}
+
+.whatido-card h3 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 14px;
+  color: var(--ink);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.whatido-en {
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+  text-transform: uppercase;
+}
+
+.whatido-tagline {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.whatido-card p:not(.whatido-tagline) {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 1024px) {
+  .whatido-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .whatido-grid {
+    grid-template-columns: 1fr;
+  }
+}

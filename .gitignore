@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+
+# 非网站文件
+简历图片/
+*.docx
+*.pdf
+ai_memory_backup/
+.claude/
+src/components/.claude 0615.code-workspace
+
+# 定位文档和简历
+刘舒扬_简历_文化馆.html
+刘舒扬 简历（简化版）_01.png
+ppt 泛函/

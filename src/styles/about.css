@@ -1,0 +1,138 @@
+/* ===== About Section ===== */
+.about-section {
+  background: var(--bg);
+}
+
+.about-name {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: var(--accent-mist);
+  letter-spacing: 0.06em;
+  margin-bottom: 28px;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 0.45fr 0.55fr;
+  gap: 64px;
+  align-items: start;
+  margin-top: 16px;
+}
+
+.about-portrait {
+  aspect-ratio: 3 / 4;
+  max-height: 680px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.about-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-story {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.about-chapter {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-chapter-label {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-chapter-en {
+  font-family: var(--font-en);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.about-chapter-text p {
+  font-size: 17px;
+  line-height: 2;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+
+.about-chapter-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== Credentials Strip ===== */
+.credentials-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.credential-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 9999px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.credential-badge:hover {
+  border-color: var(--accent);
+  box-shadow: 0 2px 12px rgba(26, 138, 122, 0.1);
+}
+
+.credential-title {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.credential-org {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 1024px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-portrait {
+    max-height: 400px;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-chapter-label {
+    font-size: 28px;
+  }
+
+  .credentials-strip {
+    gap: 8px;
+  }
+}

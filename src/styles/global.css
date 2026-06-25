@@ -1,0 +1,111 @@
+/* ===== Design Tokens ===== */
+:root {
+  --bg: #F5F2EC;
+  --bg-alt: #EEEBE4;
+  --ink: #1C1C1E;
+  --ink-soft: #6B7280;
+  --ink-faint: #9CA3AF;
+  --accent: #1A8A7A;
+  --accent-hover: #1FA894;
+  --accent-mist: #6B8FA3;
+  --border: rgba(28, 28, 30, 0.08);
+  --border-strong: rgba(28, 28, 30, 0.15);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --dark-bg: #0B1120;
+  --dark-text: #E8F0F2;
+  --dark-text-soft: rgba(232, 240, 242, 0.55);
+  --dark-border: rgba(232, 240, 242, 0.12);
+
+  --font-serif: "Noto Serif SC", "Songti SC", serif;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-en: "Cormorant Garamond", Georgia, serif;
+
+  --container: 1700px;
+  --gutter: 80px;
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg);
+  font-size: 17px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===== Typography ===== */
+.kicker {
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+
+/* ===== Container ===== */
+.container {
+  width: min(var(--container), calc(100% - var(--gutter) * 2));
+  margin: 0 auto;
+}
+
+/* ===== Section Spacing ===== */
+.section {
+  padding: 100px 0 120px;
+}
+
+/* ===== Placeholder Image ===== */
+.img-placeholder {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-faint);
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+
+.img-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

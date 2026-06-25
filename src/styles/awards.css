@@ -1,0 +1,111 @@
+/* ===== Awards Section ===== */
+.awards-section {
+  background: var(--bg-alt);
+}
+
+.awards-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.awards-table tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.awards-table tr:last-child {
+  border-bottom: none;
+}
+
+.awards-table td {
+  padding: 18px 16px;
+  vertical-align: top;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.awards-year {
+  font-family: var(--font-en);
+  font-size: 14px;
+  color: var(--accent-mist);
+  white-space: nowrap;
+  width: 100px;
+  letter-spacing: 0.04em;
+}
+
+.awards-event {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.awards-result {
+  color: var(--accent);
+  font-weight: 600;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* ===== Practice Section ===== */
+.practice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.practice-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.practice-item:last-child {
+  border-bottom: none;
+}
+
+.practice-year {
+  font-family: var(--font-en);
+  font-size: 14px;
+  color: var(--accent-mist);
+  letter-spacing: 0.04em;
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.practice-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.practice-project {
+  font-size: 16px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .awards-table td {
+    padding: 14px 8px;
+    font-size: 13px;
+  }
+
+  .awards-year {
+    width: 70px;
+  }
+
+  .awards-result {
+    text-align: left;
+  }
+
+  .practice-item {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .practice-year {
+    width: auto;
+  }
+}

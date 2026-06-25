@@ -1,0 +1,111 @@
+/* ===== Contact Section ===== */
+.contact-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: var(--dark-bg);
+  color: var(--dark-text);
+  padding: 120px 0;
+}
+
+.contact-inner {
+  width: min(var(--container), calc(100% - var(--gutter) * 2));
+  margin: 0 auto;
+}
+
+.contact-section .kicker {
+  color: var(--accent);
+}
+
+.contact-section .section-title {
+  color: var(--dark-text);
+  max-width: 900px;
+  font-size: 48px;
+}
+
+.contact-subtitle {
+  font-family: var(--font-en);
+  font-size: 16px;
+  font-style: italic;
+  color: var(--dark-text-soft);
+  margin-bottom: 36px;
+}
+
+/* ===== Scene Tags ===== */
+.contact-scenes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.contact-scene-tag {
+  padding: 10px 24px;
+  border: 1px solid var(--dark-border);
+  border-radius: 9999px;
+  font-size: 14px;
+  color: var(--dark-text-soft);
+  letter-spacing: 0.04em;
+  transition: all 0.3s;
+}
+
+.contact-scene-tag:hover {
+  border-color: var(--accent);
+  color: var(--dark-text);
+  background: rgba(26, 138, 122, 0.1);
+}
+
+/* ===== Contact Cards ===== */
+.contact-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.contact-card {
+  border: 1px solid var(--dark-border);
+  padding: 20px 28px;
+  background: rgba(232, 240, 242, 0.06);
+  border-radius: 8px;
+  transition: all 0.3s;
+  min-width: 220px;
+}
+
+.contact-card:hover {
+  border-color: rgba(232, 240, 242, 0.3);
+  background: rgba(232, 240, 242, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contact-card-label {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--dark-text-soft);
+  margin-bottom: 6px;
+}
+
+.contact-card-value {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: var(--dark-text);
+}
+
+.contact-footer {
+  margin-top: 80px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(232, 240, 242, 0.08);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: rgba(232, 240, 242, 0.25);
+}
+
+@media (max-width: 768px) {
+  .contact-cards {
+    flex-direction: column;
+  }
+
+  .contact-card {
+    min-width: auto;
+  }
+}
