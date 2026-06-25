@@ -205,6 +205,14 @@ function Contact() {
             </a>
           ))}
         </div>
+        <div className="contact-qrcodes">
+          {contact.qrCodes.map((qr, i) => (
+            <div className="contact-qr-item" key={i}>
+              <img className="contact-qr-img" src={qr.image} alt={qr.alt} />
+              <div className="contact-qr-label">{qr.label}</div>
+            </div>
+          ))}
+        </div>
         <div className="contact-footer">{contact.copyright}</div>
       </div>
     </section>

@@ -182,5 +182,9 @@ export const contact = {
     { label: "微信", value: "18382446210", href: "https://weixin.qq.com" },
     { label: "小红书", value: "@舒扬舞武记", href: "https://www.xiaohongshu.com" },
   ],
+  qrCodes: [
+    { label: "微信", image: "/media/wechat-qr.jpg", alt: "微信二维码" },
+    { label: "小红书", image: "/media/xiaohongshu-qr.jpg", alt: "小红书二维码" },
+  ],
   copyright: "© 2026 刘舒扬 · 舒扬舞武记",
 };

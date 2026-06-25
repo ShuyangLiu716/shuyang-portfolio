@@ -91,6 +91,36 @@
   color: var(--dark-text);
 }
 
+/* ===== QR Codes ===== */
+.contact-qrcodes {
+  display: flex;
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.contact-qr-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-qr-img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid var(--dark-border);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px;
+}
+
+.contact-qr-label {
+  font-size: 13px;
+  color: var(--dark-text-soft);
+  letter-spacing: 0.06em;
+}
+
 .contact-footer {
   margin-top: 80px;
   padding-top: 24px;
@@ -107,5 +137,14 @@
 
   .contact-card {
     min-width: auto;
+  }
+
+  .contact-qrcodes {
+    gap: 24px;
+  }
+
+  .contact-qr-img {
+    width: 140px;
+    height: 140px;
   }
 }
