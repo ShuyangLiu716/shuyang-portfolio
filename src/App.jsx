@@ -172,8 +172,8 @@ function About() {
               <p key={i} className={p.length < 28 ? "about-p-emphasis" : ""}>{p}</p>
             ))}
           </div>
-          {about.nietzsche && (
-            <blockquote className="about-nietzsche">{about.nietzsche}</blockquote>
+          {about.quote && (
+            <blockquote className="about-quote">{about.quote}</blockquote>
           )}
         </div>
 

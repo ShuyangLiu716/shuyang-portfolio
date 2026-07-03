@@ -135,7 +135,7 @@ export const about = {
   image: "/media/hero-poster.jpg",
   imageDaily: "/media/about-portrait.png",
   imageSword: "/media/about-sword.jpg",
-  nietzsche: "Der Leib ist eine grosse Vernunft. — F. Nietzsche",
+  quote: "技进乎道。——《庄子·养生主》",
   story: {
     paragraphs: [
       "我三岁开始练功，舞蹈和武术同时长大。一条是舞蹈——启蒙老师觉得我有天分，推荐去了北京读艺校，后来考进四川音乐学院，本科四年，研究生三年，舞蹈编导专业。一条是我爸的拳馆——太极拳、八卦掌、通臂拳，从小跟着练，家传的东西长在身体里，从来没断过。",
