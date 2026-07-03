@@ -37,6 +37,7 @@
   z-index: 0;
 }
 
+
 .hero::after {
   content: "";
   position: absolute;
@@ -63,6 +64,18 @@
   font-size: 20px;
   letter-spacing: 0.15em;
   color: var(--dark-text);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-brand-en {
+  font-family: var(--font-en);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: var(--dark-text-soft);
+  text-transform: uppercase;
 }
 
 .hero-links {
@@ -122,23 +135,23 @@
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: 72px;
+  font-size: 64px;
   font-weight: 600;
-  line-height: 1.2;
+  line-height: 1.08;
   letter-spacing: -0.02em;
   color: var(--dark-text);
-  margin-bottom: 28px;
-  max-width: 900px;
+  margin-bottom: 20px;
+  white-space: nowrap;
 }
 
 .hero-attitude {
   font-family: var(--font-serif);
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 500;
-  line-height: 1.6;
+  line-height: 1.7;
   color: var(--accent);
   max-width: 680px;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
   letter-spacing: 0.02em;
 }
 
@@ -182,4 +195,20 @@
 .hero-actions .btn-outline:hover {
   background: rgba(232, 240, 242, 0.06);
   border-color: rgba(232, 240, 242, 0.3);
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 36px;
+    white-space: normal;
+  }
+
+  .hero-attitude {
+    font-size: 18px;
+  }
+
+  .hero-content {
+    padding: 40px 0 80px;
+  }
+
 }

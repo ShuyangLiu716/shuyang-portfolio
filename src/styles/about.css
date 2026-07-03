@@ -3,67 +3,79 @@
   background: var(--bg);
 }
 
-.about-name {
-  font-family: var(--font-sans);
-  font-size: 16px;
-  color: var(--accent-mist);
-  letter-spacing: 0.06em;
-  margin-bottom: 28px;
-}
-
-.about-layout {
-  display: grid;
-  grid-template-columns: 0.45fr 0.55fr;
-  gap: 64px;
-  align-items: start;
-  margin-top: 16px;
-}
-
-.about-portrait {
-  aspect-ratio: 3 / 4;
-  max-height: 680px;
-  overflow: hidden;
-  box-shadow: var(--shadow-card);
-}
-
-.about-portrait img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.about-story {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-}
-
-.about-chapter {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.about-chapter-label {
+.about-tagline {
   font-family: var(--font-serif);
-  font-size: 36px;
-  font-weight: 600;
-  color: var(--accent);
-  line-height: 1;
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--border);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 4px;
+  letter-spacing: 0.02em;
 }
 
-.about-chapter-en {
+.about-tagline-en {
   font-family: var(--font-en);
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 400;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  font-style: italic;
   color: var(--ink-faint);
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+
+.about-degree {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--accent-mist);
+  letter-spacing: 0.04em;
+  margin-bottom: 24px;
+}
+
+/* ── 传承谱系 ── */
+.about-lineage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 60px;
+}
+
+.about-lineage-item {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  color: var(--accent);
+  padding: 8px 20px;
+  border: 1px solid var(--accent);
+  border-radius: 9999px;
+  letter-spacing: 0.06em;
+  background: rgba(26, 138, 122, 0.04);
+  transition: background 0.3s;
+}
+
+.about-lineage-item:hover {
+  background: rgba(26, 138, 122, 0.1);
+}
+
+/* ── 三张竖版图 ── */
+.about-photos {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.about-photo-item img {
+  display: block;
+  height: 520px;
+  width: auto;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* ── 故事 ── */
+.about-story {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
 }
 
 .about-chapter-text p {
@@ -77,62 +89,230 @@
   margin-bottom: 0;
 }
 
-/* ===== Credentials Strip ===== */
-.credentials-strip {
+/* ── 重点句 ── */
+.about-p-emphasis {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  padding: 8px 0;
+}
+
+/* ── 尼采引言 ── */
+.about-nietzsche {
+  font-family: var(--font-en);
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  color: var(--accent-mist);
+  padding: 24px 0;
+  margin-top: 8px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* ── 子板块标题 ── */
+.about-subsection-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 32px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ── 赛场成绩（卡片式） ── */
+.about-awards {
+  margin-top: 80px;
+}
+
+.about-awards-grid {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+  flex-direction: column;
+  gap: 0;
+}
+
+.about-award-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-award-card:last-child {
+  border-bottom: none;
+}
+
+.about-award-year {
+  font-family: var(--font-en);
+  font-size: 14px;
+  color: var(--accent-mist);
+  white-space: nowrap;
+  width: 80px;
+  flex-shrink: 0;
+  letter-spacing: 0.04em;
+  padding-top: 2px;
+}
+
+.about-award-detail {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.about-award-event {
+  font-size: 15px;
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.about-award-result {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: right;
+}
+
+/* ── 舞台经历（时间线） ── */
+.about-practice {
+  margin-top: 60px;
+}
+
+.about-practice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.about-practice-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-practice-item:last-child {
+  border-bottom: none;
+}
+
+.about-practice-year {
+  font-family: var(--font-en);
+  font-size: 14px;
+  color: var(--accent-mist);
+  letter-spacing: 0.04em;
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.about-practice-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.about-practice-project {
+  font-size: 15px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+/* ── 资质分层 ── */
+.about-credentials {
   margin-top: 56px;
   padding-top: 32px;
   border-top: 1px solid var(--border);
-}
-
-.credential-badge {
   display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 20px;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.5);
-  border-radius: 9999px;
-  transition: border-color 0.3s, box-shadow 0.3s;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.credential-badge:hover {
-  border-color: var(--accent);
-  box-shadow: 0 2px 12px rgba(26, 138, 122, 0.1);
+.about-credential-tier {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
 }
 
-.credential-title {
-  font-family: var(--font-serif);
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--accent);
-}
-
-.credential-org {
+/* 专业资质 */
+.about-credential-badge--professional {
   font-size: 13px;
+  color: var(--ink);
+  padding: 8px 20px;
+  border: 1px solid var(--border-strong);
+  border-radius: 9999px;
+  letter-spacing: 0.04em;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* 协会会员 */
+.about-credential-badge--association {
+  font-size: 12px;
   color: var(--ink-soft);
+  padding: 6px 16px;
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  letter-spacing: 0.04em;
+  background: rgba(255, 255, 255, 0.3);
 }
 
-@media (max-width: 1024px) {
-  .about-layout {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  .about-portrait {
-    max-height: 400px;
-    aspect-ratio: 16 / 9;
-  }
-}
-
+/* ── 移动端 ── */
 @media (max-width: 768px) {
-  .about-chapter-label {
-    font-size: 28px;
+  .about-tagline {
+    font-size: 20px;
   }
 
-  .credentials-strip {
+  .about-photos {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .about-photo-item img {
+    height: 360px;
+  }
+
+  .about-lineage {
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  .about-lineage-item {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+
+  .about-award-detail {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .about-award-result {
+    text-align: left;
+  }
+
+  .about-practice-item {
+    flex-wrap: wrap;
     gap: 8px;
   }
+
+  .about-practice-year {
+    width: auto;
+  }
+
+  .about-credential-tier {
+    gap: 6px;
+  }
+
 }

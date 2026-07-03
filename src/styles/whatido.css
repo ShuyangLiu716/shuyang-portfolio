@@ -40,6 +40,20 @@
   opacity: 1;
 }
 
+/* ── 主推卡片（武术） ── */
+.whatido-card--primary {
+  border-color: var(--accent);
+  background: rgba(26, 138, 122, 0.04);
+}
+
+.whatido-card--primary::before {
+  opacity: 1;
+}
+
+.whatido-card--primary .whatido-tagline {
+  color: var(--accent);
+}
+
 .whatido-card h3 {
   font-family: var(--font-serif);
   font-size: 22px;
@@ -50,6 +64,8 @@
   display: flex;
   align-items: baseline;
   gap: 10px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
 }
 
 .whatido-en {
@@ -70,10 +86,21 @@
   margin-bottom: 12px;
 }
 
-.whatido-card p:not(.whatido-tagline) {
+.whatido-card p:not(.whatido-tagline):not(.whatido-result) {
   font-size: 15px;
   line-height: 1.9;
   color: var(--ink-soft);
+}
+
+/* ── 成果锚点 ── */
+.whatido-result {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  letter-spacing: 0.02em;
 }
 
 @media (max-width: 1024px) {
@@ -85,5 +112,9 @@
 @media (max-width: 768px) {
   .whatido-grid {
     grid-template-columns: 1fr;
+  }
+
+  .whatido-featured {
+    padding: 28px 24px;
   }
 }
