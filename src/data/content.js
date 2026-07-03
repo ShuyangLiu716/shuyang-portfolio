@@ -7,7 +7,7 @@ export const site = {
     { label: "关于舒扬", href: "#about" },
     { label: "联系", href: "#contact" },
   ],
-  cta: { label: "聊聊？", href: "#contact" },
+  cta: { label: "找我", href: "#contact" },
 };
 
 export const hero = {
@@ -18,7 +18,7 @@ export const hero = {
     "陈式太极拳第十二代 · 程派八卦掌第七代传人 · 舞蹈编导硕士——一半舞者的身韵，一半练拳人的精气神",
   actions: [
     { label: "看看我能做什么", href: "#whatido", primary: true },
-    { label: "聊聊？", href: "#contact", primary: false },
+    { label: "找我", href: "#contact", primary: false },
   ],
   videoSrc: "/media/hero-poster.jpg",
 };
