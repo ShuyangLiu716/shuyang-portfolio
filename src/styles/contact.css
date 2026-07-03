@@ -131,6 +131,14 @@
 }
 
 @media (max-width: 768px) {
+  .contact-section {
+    padding: 60px 0;
+  }
+
+  .contact-section .section-title {
+    font-size: 32px;
+  }
+
   .contact-cards {
     flex-direction: column;
   }
@@ -146,5 +154,9 @@
   .contact-qr-img {
     width: 140px;
     height: 140px;
+  }
+
+  .contact-footer {
+    margin-top: 48px;
   }
 }

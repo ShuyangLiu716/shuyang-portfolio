@@ -114,6 +114,11 @@
     grid-template-columns: 1fr;
   }
 
+  .whatido-card h3 {
+    white-space: normal;
+    flex-wrap: wrap;
+  }
+
   .whatido-featured {
     padding: 28px 24px;
   }

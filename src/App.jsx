@@ -11,6 +11,8 @@ import "./styles/contact.css";
 
 /* ─── Hero ─── */
 function Hero() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <section className="hero" id="home">
       <div className="hero-bg" style={{ backgroundImage: `url(${hero.videoSrc})` }} />
@@ -20,13 +22,20 @@ function Hero() {
           {site.brand}
           <span className="hero-brand-en">{site.brandEn}</span>
         </a>
-        <div className="hero-links">
+        <button
+          className={`hero-hamburger${menuOpen ? " active" : ""}`}
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="菜单"
+        >
+          <span /><span /><span />
+        </button>
+        <div className={`hero-links${menuOpen ? " open" : ""}`}>
           {site.navLinks.map((link) => (
-            <a key={link.href} href={link.href}>
+            <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>
               {link.label}
             </a>
           ))}
-          <a className="hero-cta" href={site.cta.href}>
+          <a className="hero-cta" href={site.cta.href} onClick={() => setMenuOpen(false)}>
             {site.cta.label}
           </a>
         </div>

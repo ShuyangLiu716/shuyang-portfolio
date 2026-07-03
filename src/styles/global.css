@@ -25,6 +25,20 @@
   --gutter: 80px;
 }
 
+@media (max-width: 768px) {
+  :root {
+    --gutter: 20px;
+  }
+
+  .section {
+    padding: 60px 0 72px;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+}
+
 /* ===== Reset ===== */
 *, *::before, *::after {
   box-sizing: border-box;
